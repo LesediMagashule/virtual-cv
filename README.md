@@ -1,25 +1,53 @@
-# Virtual CV
 
-Welcome to my Virtual CV repository! This project is an interactive, responsive personal portfolio website developed as part of my university coursework.
+# Hi, I'm Lesedi Magashule 👋
 
-## 🚀 Live Demo
-Once deployed on GitHub Pages, add your URL here:
-`https://LesediMagashule.github.io/virtual-cv`
+### BSc Information Technology | Aspiring Data & Business Analyst
 
-## 📌 Features
-- **About Me:** Professional overview and background.
-- **Resume/CV:** Direct link to view and download CV.
-- **Technical Skills:** Highlights key tools and languages.
-- **Projects:** Interactive cards with links to GitHub repositories.
-- **Contact Form:** Interactive form for reaching out.
+I am an Information Technology graduate-in-waiting from North-West University (NWU). I have successfully completed all my academic modules and am awaiting my formal graduation in 2027.
 
-## 🛠️ Technologies Used
-- **HTML5:** Semantic structure
-- **CSS3:** Responsive layout and styling
-- **JavaScript:** DOM manipulation and interactive features
-- **Git & GitHub:** Version control and GitHub Pages hosting
+I am passionate about technology, data and finding practical solutions to problems. I am currently looking for entry-level opportunities where I can apply my knowledge, develop my professional skills and gain industry experience.
 
-## 💻 Local Setup
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/LesediMagashule/virtual-cv.git](https://github.com/LesediMagashule/virtual-cv.git)
+## About Me
+- 🎓 BSc Information Technology – North-West University
+- 📊 Interested in Data Analytics and Business Analytics
+- 💻 Interested in databases, programming and computer networks
+- 🌱 Always willing to learn and develop new skills
+- 🎥 Enjoy content creation and experimenting with digital tools
+- 💼 Open to graduate programmes and entry-level opportunities across South Africa
+
+## Technical Knowledge
+- Java and Object-Oriented Programming
+- Data Structures and Algorithms
+- Database Management
+- Computer Networks
+- Data Analytics
+- Descriptive Statistics
+- Systems Analysis and Design
+- Information Security
+
+## Professional Skills
+- Analytical and problem-solving skills
+- Teamwork and cooperation
+- Communication
+- Time management
+- Discipline and adaptability
+- Ability to work under pressure
+
+## Education
+**North-West University**
+Bachelor of Science in Information Technology  
+Academic modules completed – 2026  
+Formal graduation expected – 2027
+
+**Atlehang Secondary School**
+National Senior Certificate – 2021
+
+## Academic Highlights
+- IT Developments – 75% (Distinction)
+- Descriptive Statistics – 68%
+- Computer Networks – 65%
+- Advanced Databases – 65%
+
+## Let's Connect
+- GitHub: https://github.com/LesediMagashule
+
